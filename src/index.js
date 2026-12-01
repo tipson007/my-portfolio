@@ -1,6 +1,6 @@
 import initTilt from './js/tilt';
 import initSr from './js/sr';
-import { profileImage, awsImage, projectImage, quizImage, uxImage, favicon } from './js/images';
+import { profileImage, awsImage, projectImage, quizImage, uxImage, entrafxImage, beatsImage, foundryImage, terraformImage, favicon } from './js/images';
 import './style/main.scss';
 
 // Set favicon
@@ -12,6 +12,18 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelector('#about img').src = profileImage;
   
   // Project images
+  document.querySelectorAll('[data-agent-image="foundry"]').forEach((img) => {
+    img.src = foundryImage;
+  });
+  document.querySelectorAll('[data-agent-image="terraform"]').forEach((img) => {
+    img.src = terraformImage;
+  });
+  document.querySelectorAll('[data-agent-image="beats"]').forEach((img) => {
+    img.src = beatsImage;
+  });
+  document.querySelectorAll('[data-agent-image="entrafx"]').forEach((img) => {
+    img.src = entrafxImage;
+  });
   const projectImages = document.querySelectorAll('.project-wrapper__image img');
   projectImages.forEach((img, index) => {
     switch(index) {
